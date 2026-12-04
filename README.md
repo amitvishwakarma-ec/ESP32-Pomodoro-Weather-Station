@@ -2,7 +2,9 @@
 
 A compact, breadboard-based hostel desk companion built with **ESP32**, **0.96" I2C OLED**, and **DHT22**. It combines a physical Pomodoro study timer (25 min study / 5 min break) with live room temperature and humidity monitoring—all on a single screen.
 
-![Desk Setup](overview.jpg)
+<p align="center">
+  <img src="overview.jpg" alt="Desk Setup" width="650"/>
+</p>
 
 ---
 
@@ -35,8 +37,11 @@ A compact, breadboard-based hostel desk companion built with **ESP32**, **0.96" 
 | **Button 1** *(Start/Pause)* | Signal / GND | `GPIO 18` / `GND` |
 | **Button 2** *(Mode/Reset)* | Signal / GND | `GPIO 19` / `GND` |
 
-![Top-Down Wiring](wiring-top-view.jpg)
-![OLED Close-up](oled-closeup.jpg)
+### 📸 Hardware Gallery
+
+| Top-Down Wiring | OLED Close-Up |
+| :---: | :---: |
+| <img src="wiring-top-view.jpg" alt="Top-Down Wiring" width="400"/> | <img src="oled-closeup.jpg" alt="OLED Close-up" width="400"/> |
 
 ---
 
